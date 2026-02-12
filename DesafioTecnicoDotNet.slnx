@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DesafioTecnico.Console/DesafioTecnico.Console.csproj" />
+  <Project Path="DesafioTecnico.DotNet.API/DesafioTecnico.DotNet.API.csproj" />
+  <Project Path="DesafioTecnicoDotNet.WorKer/DesafioTecnicoDotNet.WorKer.csproj" />
+  <Project Path="DesafioTecnicoMVC.Web/DesafioTecnicoMVC.Web.csproj" />
+</Solution>
